@@ -1,7 +1,7 @@
 CXX = g++
 CXXFLAGS = -std=c++17 -Wall -Wextra -Werror
 
-LABS = lab01 lab02 lab03 lab04 lab05
+LABS = lab02 lab03 lab04 lab05
 
 .PHONY: all clean $(LABS)
 
