@@ -1,5 +1,4 @@
 ## Git lab
----
 #### Commands used
 - `git init` - repo initialization
 - `git add .` - prepare changes for commit (. means current dir)
