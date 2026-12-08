@@ -11,5 +11,12 @@ $(LABS):
 	mkdir -p build
 	$(CXX) $(CXXFLAGS) $@/main.cpp -o build/$@.a
 
+run: all
+	@for lab in $(LABS); do \
+		echo "--- &&lab ---"; \
+		./build/$$lab.a || exit 1; \
+		echo ""; \
+	done
+
 clean:
 	rm -rf build
