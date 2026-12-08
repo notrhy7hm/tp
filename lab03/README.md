@@ -3,7 +3,7 @@
 ### Project Structure
 
 ```text
-lab3/
+lab03/
 ├── singleton.hpp
 ├── factory_method.hpp
 ├── abstract_factory.hpp
