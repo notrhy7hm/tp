@@ -9,4 +9,4 @@ lab05/
 ├── adapter.hpp
 ├── main.cpp
 └── README.md
-```⏎                                                                                             
+```
